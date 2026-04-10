@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ejercicio 6</title>
+</head>
+<body>
+<input id="num1">
+<input id="num2">
+<button id="btn">sumar</button>
+<p id="r"></p>
+    <script>
+        const c = document.getElementById("btn")
+        const r = document.getElementById("r")
+    
+    c.addEventListener("click", function(){ 
+        const a = Number(document.getElementById("num1").value)
+        const b = Number(document.getElementById("num2").value)
+        let suma = a + b 
+        r.innerHTML = "La suma es: " + suma 
+    })
+        
+    </script>
+
+</body>
+</html>

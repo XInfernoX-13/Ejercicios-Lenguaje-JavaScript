@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ejercicio 8</title>
+</head>
+<body>
+
+<img id="foto" src="https://picsum.photos/200/150?random=1">
+<button id="btn">cambiar</button>
+
+<script>
+var f = document.getElementById("foto")
+var b = document.getElementById("btn")
+
+b.addEventListener("click", function(){
+    f.src = "https://picsum.photos/200/150?random=" + Math.random()
+})
+</script>
+
+</body>
+</html>

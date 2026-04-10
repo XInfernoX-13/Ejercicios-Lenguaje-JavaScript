@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ejercicio 10</title>
+    <style>
+        .c {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: gray;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div id="r" class="c"></div>
+<div id="n" class="c"></div>
+<div id="v" class="c"></div>
+
+<button id="btn">siguiente</button>
+<p id="t"></p>
+
+<script>
+var r = document.getElementById("r")
+var n = document.getElementById("n")
+var v = document.getElementById("v")
+var b = document.getElementById("btn")
+var t = document.getElementById("t")
+
+var colores = ["red","orange","green"]
+var textos = ["Stop","Atención","Adelante"]
+var estado = 0
+
+b.addEventListener("click", function(){
+    estado = (estado + 1) % 3
+
+    r.style.background = "gray"
+    n.style.background = "gray"
+    v.style.background = "gray"
+
+    if(estado==0) r.style.background = colores[0]
+    if(estado==1) n.style.background = colores[1]
+    if(estado==2) v.style.background = colores[2]
+
+    t.innerHTML = textos[estado]
+})
+</script>
+
+</body>
+</html>

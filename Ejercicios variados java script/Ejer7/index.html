@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ejercicio 7</title>
+</head>
+<body>
+
+<p id="p">hola</p>
+<button id="btn">Ocultar</button>
+
+<script>
+let visible = true
+var p = document.getElementById("p")
+var b = document.getElementById("btn")
+
+b.addEventListener("click", function(){
+    if(visible){
+        p.style.display = "none"
+        b.innerHTML = "Mostrar"
+        visible = false
+    } else {
+        p.style.display = "block"
+        b.innerHTML = "Ocultar"
+        visible = true
+    }
+})
+</script>
+
+</body>
+</html>

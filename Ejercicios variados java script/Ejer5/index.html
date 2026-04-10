@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ejercicio 5</title>
+</head>
+<body>
+
+<input id="nombre">
+<button id="btn">saludar</button>
+<p id="r"></p>
+
+<script>
+const n = document.getElementById("nombre")
+const b = document.getElementById("btn")
+const v = document.getElementById("r")
+
+b.addEventListener("click", function(){
+    const v = n.value
+    r.innerHTML = "¡Hola, " + v + "!"
+})
+</script>
+
+</body>
+</html>

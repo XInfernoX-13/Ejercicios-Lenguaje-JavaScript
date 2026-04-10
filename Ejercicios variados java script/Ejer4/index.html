@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ejercicio 4</title>
+</head>
+<body>
+
+<button id="btn">hora</button>
+<p id="r"></p>
+
+<script>
+var b = document.getElementById("btn")
+var r = document.getElementById("r")
+
+b.addEventListener("click", function(){
+    var x = new Date()
+    var h = x.toLocaleTimeString()
+    r.innerHTML = h
+})
+</script>
+
+</body>
+</html>
